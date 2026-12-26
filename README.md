@@ -62,12 +62,27 @@ secara acak di salahsatu gua.
 
 
 ## ᯓ★ Cara Menjalankan Program
-1. Download Zip dari github
-3. Ekstrak semua file zip
-4. Download pygame ika anda belum mendownload library tersebut
-5. Download library pytmx jika anda belum mendownload library tersebut
-6. Jalankan main kode di teks editor anda
+### Kebutuhan
+- Git (opsional jika unduh zip)
+- Python
 
+
+1. Download Zip & ekstrak, atau
+2. Clone repo ini
+```bash
+git clone https://github.com/BintangAF/python_game_Luna-Island.git
+cd python_game_Luna-Island
+```
+3. Setup Virtual Environment & Unduh dependensi
+```bash
+python -m venv .venv
+source .venv/bin/activate          # Windows (CMD): .venv\Scripts\activate.bat
+pip install -r REQUIREMENT.md
+```
+6. Jalankan file `main.py` di terminal
+```bash
+python main.py
+```
 
 ---
 
